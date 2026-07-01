@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Handbooks Store — Browse &amp; Download</title>
+    <meta
+      name="description"
+      content="Handbooks Store — browse and download practical handbooks on finance, business, technology, and more."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="finrep — Handbooks Store">
+          <img src="assets/finrep-logo.png" alt="finrep" class="brand-logo" />
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-name">Handbooks Store</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#catalog">Catalog</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <h1 class="hero-title">Practical handbooks,<br />ready to download.</h1>
+          <p class="hero-sub">
+            Browse the collection, find what you need, and download it instantly — free.
+          </p>
+          <a class="btn btn-primary" href="#catalog">Browse the catalog</a>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog">
+        <div class="container">
+          <div class="catalog-head">
+            <h2 class="section-title">Catalog</h2>
+            <p class="catalog-count" id="resultCount" aria-live="polite"></p>
+          </div>
+
+          <div class="controls">
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search by title, author, or topic…"
+                aria-label="Search handbooks"
+              />
+            </div>
+            <div class="filters" id="categoryFilters" role="group" aria-label="Filter by category"></div>
+          </div>
+
+          <div class="grid" id="handbookGrid"></div>
+          <p class="empty-state" id="emptyState" hidden>
+            No handbooks match your search. Try a different term or category.
+          </p>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="container about-inner">
+          <h2 class="section-title">About the store</h2>
+          <p>
+            The Handbooks Store is a simple, fast catalog for browsing and downloading
+            handbooks. It runs as a static site — no accounts, no tracking — and is built to
+            drop into a larger website later. The handbooks shown here are sample placeholders;
+            real content can be swapped in without touching the code.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="brand-name small"
+          >Handbooks<span class="brand-accent">Store</span></span
+        >
+        <span class="footer-note">A FINREP project · <span id="year"></span></span>
+      </div>
+    </footer>
+
+    <script src="data/handbooks.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

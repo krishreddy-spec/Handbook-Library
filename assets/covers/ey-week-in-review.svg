@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 440" width="340" height="440" role="img" aria-label="EY US Week in Review cover">
+  <defs><clipPath id="c"><rect width="340" height="440" rx="8"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="340" height="440" fill="#2e2e38"/>
+    <rect x="0" y="0" width="340" height="8" fill="#ffe600"/>
+    <text x="30" y="70" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#ffe600">EY</text><polygon points="96,36 120,30 112,64 90,66" fill="#ffe600" opacity="0.9"/><polygon points="120,32 140,28 132,58 114,60" fill="#ffe600" opacity="0.65"/>
+    <text x="31" y="150" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#9a9aa6">WEEK IN REVIEW</text>
+    <text x="30" y="200" font-family="Georgia, serif" font-size="37" fill="#ffffff">US Week in</text><text x="30" y="245" font-family="Georgia, serif" font-size="37" fill="#ffffff">Review</text>
+    <rect x="31" y="271" width="58" height="4" fill="#ffe600"/>
+    <text x="31" y="305" font-family="Arial, sans-serif" font-size="14" fill="#b8b8c0">Financial reporting developments</text>
+    <text x="31" y="327" font-family="Arial, sans-serif" font-size="14" fill="#b8b8c0">Weekly Update</text>
+    <text x="31" y="416" font-family="Arial, sans-serif" font-size="12" letter-spacing="1" fill="#9a9aa6">2026 EDITION</text>
+    <g><rect x="236" y="356" width="46" height="46" fill="#ffe600" opacity="0.95"/><rect x="264" y="356" width="46" height="46" fill="#f4d800" opacity="0.85"/><rect x="292" y="356" width="46" height="46" fill="#d9bf00" opacity="0.8"/><rect x="250" y="384" width="46" height="46" fill="#ffef7a" opacity="0.78"/><rect x="278" y="384" width="46" height="46" fill="#bfa900" opacity="0.72"/></g>
+  </g>
+</svg>

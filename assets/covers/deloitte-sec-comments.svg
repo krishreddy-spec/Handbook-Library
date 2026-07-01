@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 440" width="340" height="440" role="img" aria-label="Deloitte Roadmap: SEC Comment Letter Considerations cover">
+  <defs><clipPath id="c"><rect width="340" height="440" rx="8"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="340" height="440" fill="#ffffff"/>
+    <rect x="0" y="0" width="340" height="8" fill="#000000"/>
+    <text x="30" y="60" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#000000">Deloitte</text><circle cx="158" cy="53" r="5" fill="#86bc25"/>
+    <text x="31" y="150" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#7a7a7a">ROADMAP</text>
+    <text x="30" y="200" font-family="Georgia, serif" font-size="31" fill="#101010">SEC Comment</text><text x="30" y="239" font-family="Georgia, serif" font-size="31" fill="#101010">Letter</text><text x="30" y="278" font-family="Georgia, serif" font-size="31" fill="#101010">Considerations</text>
+    <rect x="31" y="304" width="58" height="4" fill="#86bc25"/>
+    <text x="31" y="338" font-family="Arial, sans-serif" font-size="14" fill="#5b5b5b">Roadmap series</text>
+    <text x="31" y="360" font-family="Arial, sans-serif" font-size="14" fill="#5b5b5b">SEC Reporting</text>
+    <text x="31" y="416" font-family="Arial, sans-serif" font-size="12" letter-spacing="1" fill="#7a7a7a">2026 EDITION</text>
+    <g><rect x="236" y="356" width="46" height="46" fill="#86bc25" opacity="0.95"/><rect x="264" y="356" width="46" height="46" fill="#43b02a" opacity="0.85"/><rect x="292" y="356" width="46" height="46" fill="#009a44" opacity="0.8"/><rect x="250" y="384" width="46" height="46" fill="#00a3a1" opacity="0.78"/><rect x="278" y="384" width="46" height="46" fill="#0076a8" opacity="0.72"/></g>
+  </g>
+</svg>

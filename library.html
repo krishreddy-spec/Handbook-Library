@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Big 4 Handbook Library — finrep</title>
+    <meta
+      name="description"
+      content="A curated library of Big 4 accounting and SEC reporting handbooks — KPMG, Deloitte, PwC, and EY — for filing-readiness benchmarking."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="finrep.css?v=13" />
+  </head>
+  <body>
+    <!-- Announcement bar -->
+    <div class="announce">
+      <div class="container announce-inner">
+        <span class="announce-dot">📣</span>
+        <span
+          >New: the Big 4 Handbook Library is now part of finrep Resources</span
+        >
+        <a href="#library" class="announce-link">Explore ↗</a>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="finrep home">
+          <img src="assets/finrep-logo.png" alt="finrep" class="brand-logo" />
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#library">Handbooks</a>
+          <a href="#firms">Firms</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero with moving background -->
+      <section class="hero">
+        <!-- Optional licensed background video: drop a file at assets/videos/hero.mp4 -->
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster=""
+        ></video>
+        <div class="hero-motion" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Resources · Handbook Library</p>
+            <h1 class="hero-title">Big 4 handbooks, one library.</h1>
+            <p class="hero-sub">
+              Curated accounting and SEC reporting guidance from KPMG, Deloitte,
+              PwC, and EY — organized for benchmarking against peer registrants.
+            </p>
+            <div class="hero-actions">
+              <a href="#library" class="btn btn-primary btn-lg">Browse the library</a>
+            </div>
+            <div class="firm-strip" id="firms" aria-label="Featured firms">
+              <span class="firm-tag firm-KPMG">KPMG</span>
+              <span class="firm-tag firm-Deloitte">Deloitte</span>
+              <span class="firm-tag firm-PwC">PwC</span>
+              <span class="firm-tag firm-EY">EY</span>
+            </div>
+          </div>
+          <div class="hero-standards" id="heroStandards" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Featured handbook (pinned at top) -->
+      <section class="featured" id="featured" aria-label="Featured handbook"></section>
+
+      <!-- Showcase reel: covers sliding side by side (looping, video-like) -->
+      <section class="showcase" aria-label="Featured handbooks">
+        <div class="container">
+          <div class="reel-frame">
+            <div class="reel-head">
+              <span class="live-dot" aria-hidden="true"></span> Now in the library
+              — KPMG · PwC · EY · Deloitte
+            </div>
+            <div class="reel-rows" id="reel"></div>
+            <div class="reel-fade reel-fade-l" aria-hidden="true"></div>
+            <div class="reel-fade reel-fade-r" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Library -->
+      <section id="library" class="library">
+        <div class="container">
+          <div class="lib-head">
+            <div>
+              <h2 class="section-title">The Handbook Library</h2>
+              <p class="section-sub" id="resultCount"></p>
+            </div>
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search handbooks, topics (ASC 606, leases)…"
+                aria-label="Search handbooks"
+              />
+            </div>
+          </div>
+
+          <div class="filters" id="firmFilters" role="group" aria-label="Filter by firm"></div>
+
+          <div class="firm-overview" id="firmOverview" hidden></div>
+
+          <div class="grid" id="grid"></div>
+          <p class="empty-state" id="emptyState" hidden>
+            No handbooks match your search.
+          </p>
+        </div>
+      </section>
+
+      <!-- About / disclaimer -->
+      <section id="about" class="about">
+        <div class="container about-inner">
+          <h2 class="section-title">About this library</h2>
+          <p>
+            The Handbook Library curates publicly published accounting and SEC
+            reporting guidance so filing teams can benchmark treatments against
+            peer registrants quickly. Each entry links to its source handbook and
+            can carry a short preview clip.
+          </p>
+          <p class="disclaimer">
+            KPMG, Deloitte, PwC, and EY names and marks are the property of their
+            respective owners and are referenced here solely to identify the
+            source of each handbook. This library implies no partnership or
+            endorsement. Replace the placeholder previews with content you are
+            licensed to distribute.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <img src="assets/finrep-logo.png" alt="finrep" class="footer-logo" />
+        <span class="footer-note">Handbook Library · <span id="year"></span></span>
+      </div>
+    </footer>
+
+    <script src="data/csv-loader.js?v=13"></script>
+    <script src="data/big4-handbooks.js?v=13"></script>
+    <script src="library.js?v=13"></script>
+  </body>
+</html>
