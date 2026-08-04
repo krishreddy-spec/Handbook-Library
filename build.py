@@ -94,7 +94,7 @@ def scan_dropped_pdfs(rows, fieldnames):
         idx += 1
     return added
 
-# One config per catalog. Add the store here too once data/handbooks.csv exists.
+# One config per catalog.
 CONFIGS = [
     {
         "csv": "data/big4-handbooks.csv",
@@ -105,13 +105,6 @@ CONFIGS = [
         "pdf_meta": ["firm", "topic"],
         # auto-register firm-prefixed PDFs dropped into handbooks/
         "scan_pdfs": True,
-    },
-    {
-        "csv": "data/handbooks.csv",
-        "js": "data/handbooks.js",
-        "var": "HANDBOOKS",
-        "int_fields": ["pages", "year"],
-        "pdf_meta": ["author", "category"],
     },
 ]
 
