@@ -3,18 +3,6 @@
 // `cover` values map to a CSS gradient class in styles.css (cover-1 .. cover-8).
 window.HANDBOOKS = [
   {
-    id: "home-gardening",
-    title: "The Complete Guide to Home Gardening",
-    author: "Sample Author",
-    category: "Lifestyle",
-    pages: 128,
-    year: 2026,
-    cover: "cover-1",
-    description:
-      "From choosing your soil to seasonal planting and watering routines — everything you need to grow a productive, low-maintenance garden.",
-    file: "handbooks/home-gardening.pdf",
-  },
-  {
     id: "personal-finance",
     title: "Beginner's Handbook to Personal Finance",
     author: "Sample Author",
@@ -37,18 +25,6 @@ window.HANDBOOKS = [
     description:
       "Set up your space, communicate clearly across time zones, and protect work-life balance while working from anywhere.",
     file: "handbooks/remote-work.pdf",
-  },
-  {
-    id: "home-cooking",
-    title: "Essential Home Cooking Techniques",
-    author: "Sample Author",
-    category: "Cooking",
-    pages: 112,
-    year: 2026,
-    cover: "cover-4",
-    description:
-      "Knife skills, building flavor, and reliable weeknight meals — the foundations every home cook should know.",
-    file: "handbooks/home-cooking.pdf",
   },
   {
     id: "photography",

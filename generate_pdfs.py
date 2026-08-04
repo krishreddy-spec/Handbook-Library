@@ -9,19 +9,6 @@ replace them with real FINREP handbooks later (keep the same filenames).
 import os
 
 HANDBOOKS = [
-    ("home-gardening.pdf", "The Complete Guide to Home Gardening", [
-        "Chapter 1 - Getting Started",
-        "Choosing the right spot, understanding your soil, and planning",
-        "your first beds for a productive and low-maintenance garden.",
-        "",
-        "Chapter 2 - Seasonal Planting",
-        "What to plant and when, from early spring greens to autumn roots.",
-        "",
-        "Chapter 3 - Watering & Feeding",
-        "Simple routines that keep plants healthy without wasting water.",
-        "",
-        "This is placeholder sample content for the Handbooks Store demo.",
-    ]),
     ("personal-finance.pdf", "Beginner's Handbook to Personal Finance", [
         "Chapter 1 - Budgeting Basics",
         "Build a budget that fits real life and actually sticks.",
@@ -43,18 +30,6 @@ HANDBOOKS = [
         "",
         "Chapter 3 - Work-Life Balance",
         "Boundaries and routines that prevent burnout.",
-        "",
-        "This is placeholder sample content for the Handbooks Store demo.",
-    ]),
-    ("home-cooking.pdf", "Essential Home Cooking Techniques", [
-        "Chapter 1 - Knife Skills",
-        "Safe, efficient cutting for faster, more even cooking.",
-        "",
-        "Chapter 2 - Building Flavor",
-        "Salt, fat, acid, and heat: the foundations of good food.",
-        "",
-        "Chapter 3 - Weeknight Meals",
-        "Fast, reliable dishes with everyday ingredients.",
         "",
         "This is placeholder sample content for the Handbooks Store demo.",
     ]),
